@@ -1,9 +1,15 @@
-Welcome to the Pazzle wiki!
+<h1>Welcome to the TriPazzle wiki!</h1>
 
-Start Command(Windows 10で確認済み)
+</h3>ソフトウェア(Windows 10)</h3>
+ ・Vagrant (https://www.vagrantup.com/)
+ ・Virtual Box (https://www.virtualbox.org/)
+ ・Git (https://git-scm.com/) ※Mac/Linuxはターミナルで実行可
+ ・コマンドプロント ※管理者権限で実行
 
- git clone https://github.com/MuiMui6/Pazzle.git
- cd SM32
+<h3>開始コマンド(Windows 10で確認済み)</h3>
+
+ git clone https://github.com/MuiMui6/TriPazzle.git
+ cd TriPazzle
  ssh-keygen -t rsa(※１回やってるなら省いてOK)
  composer install（又はcomposer update）
  cp .env.example .env
@@ -14,3 +20,19 @@ Start Command(Windows 10で確認済み)
  vagrant ssh
  cd code
  php artisan migrate --seed
+ 
+立ち上げを終了
+
+ exit
+ vagrant halt
+
+<h3>商品追加・編集など画像関係の処理を実行するためのコマンド(Windows 10)</h3>
+※コマンドプロントを管理者権限で実行(1回実行すれば大丈夫です)
+
+ cd C:\User\[ユーザ名]\TriPazzle
+ ※vagrant up (Gitで「vagrant up」を実行している間は不要)
+ vagrant ssh
+ php artisan storage:link
+
+Vagrant upからvagrant haltを実行するまでの間は
+ブラウザで「192.168.10.10」にアクセスしていただくことでご覧いただけます。
