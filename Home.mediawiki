@@ -19,9 +19,8 @@
  vagrant ssh
  cd code
  php artisan migrate --seed
- 
-立ち上げを終了
 
+<h3>立ち上げを終了</h3>
  exit
  vagrant halt
 
