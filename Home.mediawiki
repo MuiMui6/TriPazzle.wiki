@@ -7,7 +7,6 @@
  ・コマンドプロント ※管理者権限で実行
 
 <h3>開始コマンド(Windows 10で確認済み)</h3>
-
  git clone https://github.com/MuiMui6/TriPazzle.git
  cd TriPazzle
  ssh-keygen -t rsa(※１回やってるなら省いてOK)
