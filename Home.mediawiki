@@ -37,6 +37,7 @@ Vagrant upからvagrant haltを実行するまでの間は
 
 <h3>ユーザ（※php artisan migrate --seed　実行後にログイン可能）</h3>
 <h4>Passwordは “secret” で全ユーザ共通</h4>
+<h4>Secret Keyは "1234567890" で全ユーザ共通</h4>
 管理者権限有り
  ID:admin@mail.com
  ID:mail1@mail.com
