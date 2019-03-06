@@ -1,0 +1,15 @@
+当作品はメール機能を「Mailtrap」を使用しています。
+
+なので、新規登録やユーザ認証は「.env」ファイル作成後、
+ファイル内にある下記の内容を
+Mailtrapログイン→Demo Index→Credentialsにある
+「UserName」「Password」を書き換えて使用してください。
+
+MAIL_USERNAME=[UserName]
+MAIL_PASSWORD=[Password]
+
+※もし、一度「.env」ファイルを変更せず、使用した場合は下記のコマンドを実行して下さい。
+ vagrant up
+ vagrant ssh
+ cd code
+ php artisan config:cache
